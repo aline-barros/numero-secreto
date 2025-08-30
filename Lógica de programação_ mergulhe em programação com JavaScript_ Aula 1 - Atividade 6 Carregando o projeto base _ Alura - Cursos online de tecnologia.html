@@ -1,0 +1,2591 @@
+<!DOCTYPE html>
+<!-- saved from url=(0097)https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473 -->
+<html lang="pt-BR" data-product="alura"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style class="vjs-styles-defaults">
+      .video-js {
+        width: 300px;
+        height: 150px;
+      }
+
+      .vjs-fluid:not(.vjs-audio-only-mode) {
+        padding-top: 56.25%
+      }
+    </style><style class="vjs-styles-dimensions">
+      .video-player-dimensions {
+        width: 1280px;
+        height: 720px;
+      }
+
+      .video-player-dimensions.vjs-fluid:not(.vjs-audio-only-mode) {
+        padding-top: 56.25%;
+      }
+    </style>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+
+	
+		
+
+
+
+
+
+
+    
+        
+            
+            <!-- Google Tag Manager -->
+            <script async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/clarity.js.download"></script><script type="text/javascript" async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/j5yix797ro"></script><script async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/OiIKV8DdRsC6DWlZuu25.js.download"></script><script type="text/javascript" async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/23465.js.download"></script><script type="text/javascript" async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/js"></script><script async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/qukryqvi.js.download"></script><script>
+                ;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                    'https://stape.alura.com.br/qukryqvi.js?st='+i+dl;f.parentNode.insertBefore(j,f);
+                })(window,document,'script','dataLayerAlura','NTLWWLR');
+            </script>
+            <!-- End Google Tag Manager -->
+        
+        
+    
+
+
+    <script>
+        let dataLayerAlura = window.dataLayerAlura || [];
+        dataLayerAlura.push({
+            'event': 'virtual_page_view',
+            'page_category': 'Aula',
+            
+            
+            
+                
+                    
+                    
+                        
+                        'user_id': '7245688',
+                        'plan': 'Plus',
+                        'type': 'B2C',
+                        'company_id':'',
+                        'first_purchase_date': '2025-03-04',
+                        'last_purchase_date': '2025-03-04',
+                        'expiration_date': '2026-03-04',
+                        'email': 'cff6c72d720b8db02d9562848e5a0ce6f3a43cef06c4ca4632bb7c05079d45e5'
+                    
+                
+            
+        });
+    </script>
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+
+
+	<title>Lógica de programação: mergulhe em programação com JavaScript: Aula 1 - Atividade 6 Carregando o projeto base | Alura - Cursos online de tecnologia</title>
+
+	<link rel="shortcut icon" href="https://cursos.alura.com.br/assets/images/alura/favicon.ico">
+
+	<link href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/css" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.gstatic.com/">
+
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/video-js.7b9aee00.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/silvermine-videojs-quality-selector.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/prettify.9c184279.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/github.754087c4.css">
+
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/base.f643e441.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/formattedText.e58775de.css">
+
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/container.ca700c42.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/classPage.35ed9dca.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/menuSettings.f67f102b.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskProgress.80674897.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskMessageInfo.7a825cac.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/alternativeList.49df89b9.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskFeedback.6e3e10b9.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/markdown.3ec31c65.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/finishSection.05b28ac1.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/phrase.b8a0763c.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hqexplanation.3ed41021.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/openquestion.2889f14f.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/textcontent.7298b79f.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/video.9cce2314.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/singlechoice.b545e19f.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/music.8fe6cab6.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/multiplechoice.70f60e4c.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/videodialog.36286910.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/fillintheblank.59273039.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/speakingpractice.13b2c5c5.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/pronunciationpractice.d512f574.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/repetition.492af846.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/genericVideo.4767d8de.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/projectSubmit.ce2f9d80.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/sortBlocks.745c0109.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/maze.7b784acd.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/extraContentTask.b2d126e6.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskContent.1ef47209.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskButtons.ed4fd65b.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/dragAndDrop.31396582.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/alert.62c25321.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/markdownEditor.8938d7a8.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/audioPlayer.0a362c88.css">
+	
+	
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/processingVideoTasksAlert.dbc34250.css">
+	<link rel="stylesheet" type="text/css" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/clipper.647d33f8.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/back-to-top.9a8b5967.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/videoShortcutsModal.e1c7fc31.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/modal.5da2b30a.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/modalCoursePreviewMode.fe9f769f.css">
+	
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/checkpointModal.81d064e3.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/modalScratchSelectTeam.ec20bf5a.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/successMessage.cb6c074e.css">
+
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/dark-mode.93e5671c.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/taskFeedbackAnswer.72669c00.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/theater-mode.5995e9f2.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/autoplay-videojs.eefac430.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/linkSubmit.8b21d60b.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/search.f4fa7d71.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/engagementSearch.f7092722.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/engagementMenu.47f6fc67.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/bannerTitleEngagement.f59777ee.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/headerNews.cc911c64.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/header.eb5789a4.css">
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/pointsGraphic.c516058d.css">
+
+	
+	<style type="text/css">
+		.task:before, .video-js .vjs-play-progress {
+			background-color: #2A7AE4;
+		}
+
+
+	</style>
+
+	
+
+	<!-- Remove cookie banner from hubspot -->
+	<style>
+		div#hs-eu-cookie-confirmation {
+			display: none;
+		}
+	</style>
+
+	<script async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hotjar-1638253.js.download"></script><script async="" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/modules.a3cb6dcf71aec7e1a87f.j.download" charset="utf-8"></script></head>
+
+
+
+
+
+<body class="darkmode theatermode"><div id="1754674600593"><template shadowrootmode="closed"><section><div></div><style data-styled="active" data-styled-version="6.1.15"></style></section></template></div>
+
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+    <header class="menu">
+        
+
+
+
+<section id="headerBusca" class="headerBusca">
+    <div class="container">
+        
+            
+            <a href="https://cursos.alura.com.br/search" aria-label="busca" class="headerBusca-icon headerBusca-icon-mobile --mobile-only" role="button" aria-expanded="false" aria-controls="headerBusca-form">
+                <svg class="headerBusca-icon-svg"><use xlink:href="/assets/images/header/icon-busca.svg#busca"></use></svg>
+            </a>
+            
+            <form action="https://cursos.alura.com.br/search" id="headerBusca-form" class="headerBusca-form headerBusca-form--retratil">
+                <div class="search-input-wrapper search-move-on-desktop" tabindex="0" autofocus="">
+                    <div class="search-input-with-icon">
+                        
+                        <input type="search" class="skipKeyPress headerBusca-form-input" id="headerBusca-campoBusca" name="query" placeholder="O que você quer aprender?" aria-label="Barra de pesquisa para buscar o termo desejado ">
+                        <div class="search-buttons">
+                            <div class="search-button__border">
+                                
+                                <button class="headerBusca-submit search-and-send-data" aria-label="Realizar a pesquisa do termo digitado " type="submit">
+                                    Pesquisar
+                                </button>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </form>
+        
+    </div>
+</section>
+
+        <div class="menu__topbar --space-container --mobile-only">
+            <button class="menu__toggle-btn"></button>
+        </div>
+
+        <div class="menu__drawer">
+            <div class="menu__logo --desktop-only ">
+                <a href="https://cursos.alura.com.br/dashboard">
+                    <img class="header-logo header-logo-alura logo-alura" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/logo-alura.svg" alt="alura">
+                </a>
+                
+
+
+
+
+
+
+
+            </div>
+
+            <div class="menu__profile --space-container">
+                <div class="menu__news">
+                    <div class="profile__avatar-name profile__alert ">
+                        <img class="profile__avatar" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/81699c0ac4169a9267a3bf00d722f706.png" alt="Foto de Aline Barros de Oliveira Santos">
+                        <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473#" class="profile__edit-avatar"></a>
+                        <p class="profile__info-name --mobile-only">Aline</p>
+                        <div class="navigation__item --desktop-only">
+                            <button class="navigation__item-name user-name" aria-controls="profile-menu-desktop" aria-expanded="false">Aline</button>
+                            <ul id="profile-menu-desktop" class="navigation__sublist">
+                                
+
+
+
+
+
+                                    <li class="navigation__subitem subitem">
+                                        
+                                            <div class="profile__information">
+                                                <div class="profile__information-avatar">
+                                                    <img class="profile__avatar" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/81699c0ac4169a9267a3bf00d722f706.png" alt="Foto de Aline Barros de Oliveira Santos">
+                                                </div>
+                                                <div class="profile__information-score">
+                                                    <span class="menu__score">
+                                                        <h4 class="profile__my-score">Minha pontuação</h4>
+                                                        
+
+
+
+
+
+
+<a href="https://cursos.alura.com.br/points" class="points-link header-profile-pontos" data-username="barros-aline" aria-label="seu total de pontos é 3.7k">
+
+    <div class="levelMenu-header-user-points-xp" aria-hidden="true">
+        <span class="levelMenu-header-user-points-xp-points bootcamp-text-color" data-username="barros-aline">3.7k</span><span class="levelMenu-header-user-points-xp-name">xp</span>
+    </div>
+
+    
+
+
+
+
+
+
+<div class="pointsGrid pointsGrid--small" aria-label="total de pontos por dia">
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 10/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 11/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 12/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 13/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 14/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 15/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 16/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 17/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 18/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 19/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 20/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 21/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 22/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 23/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 24/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 25/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 26/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 27/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 28/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 29/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 30/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 31/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 01/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 02/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 03/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 04/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 05/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 06/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 07/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 08/08/2025
+			</span>
+		</div>
+	
+</div>
+
+</a>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        
+                                    </li>
+                                
+
+
+
+
+    
+    
+
+    
+    
+
+
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/user/barros-aline" class="subitem__link">
+        <div class="subitem__icon --mine"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Perfil &amp; Certificados</h4>
+            <p class="subitem__description">Gerencie seu perfil e acompanhe sua evolução</p>
+        </div>
+    </a>
+</li>
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/my_profile" class="subitem__link">
+        <div class="subitem__icon --edit"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Editar meu perfil</h4>
+        </div>
+    </a>
+</li>
+
+
+
+
+
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/user/payments" class="subitem__link">
+        <div class="subitem__icon --purchases"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Minha matrícula</h4>
+            <p class="subitem__description">Nota fiscal e detalhes do seu plano</p>
+        </div>
+    </a>
+</li>
+
+
+
+
+
+
+
+
+
+
+    
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/signout" class="subitem__link">
+        <div class="subitem__icon --logout"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Sair</h4>
+        </div>
+    </a>
+</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                    
+
+
+
+
+
+
+
+<button aria-label="novidades" class="header-news-button notification-not-seen" aria-controls="headerNews" aria-expanded="false"></button>
+<div id="headerNews" class="header-news header-nav bootcamp-header-dark-theme" aria-hidden="true" tabindex="-1" data-exists-notification="true">
+    
+
+    
+
+        
+
+            <span class="header-news-text bootcamp-text-color">Novidades</span>
+            <ul class="header-news-list">
+
+                
+
+                    <li class="news__item header-news-item--highlighted">
+
+                        <a class="header-news-item-link news__link" href="https://cursos.alura.com.br/course/react-tecnicas-avancadas-otimizacao-desempenho?utm_source=gnarus&amp;utm_medium=timeline" target="" tabindex="-1">
+                            <img class="news__icon" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/react-tecnicas-avancadas-otimizacao.svg" alt="Ícone de React: técnicas avançadas de otimização e desempenho">
+                            <div class="news__information">
+                                <span class="news__kind news__kind-course">Curso</span>
+                                <h4 class="news__name bootcamp-text-color-gray">React: técnicas avançadas de otimização e desempenho</h4>
+                                <span class="news__publishedDate bootcamp-text-color-gray">4 horas atrás</span>
+                            </div>
+                        </a>
+                    </li>
+
+                
+
+                    <li class="news__item header-news-item--highlighted">
+
+                        <a class="header-news-item-link news__link" href="https://cursos.alura.com.br/course/computacao-fundamentos-computacao-pensamento-computacional?utm_source=gnarus&amp;utm_medium=timeline" target="" tabindex="-1">
+                            <img class="news__icon" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/computacao-fundamentos-computacao-p.svg" alt="Ícone de Pensamento computacional: fundamentos da computação e lógica de programação">
+                            <div class="news__information">
+                                <span class="news__kind news__kind-course">Curso</span>
+                                <h4 class="news__name bootcamp-text-color-gray">Pensamento computacional: fundamentos da computação e lógica de programação</h4>
+                                <span class="news__publishedDate bootcamp-text-color-gray">1 dia atrás</span>
+                            </div>
+                        </a>
+                    </li>
+
+                
+
+                    <li class="news__item header-news-item--highlighted">
+
+                        <a class="header-news-item-link news__link" href="https://cursos.alura.com.br/course/ux-design-conheca-universo-experiencia-produtos-digitais?utm_source=gnarus&amp;utm_medium=timeline" target="" tabindex="-1">
+                            <img class="news__icon" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/ux-design-conheca-universo-experien.svg" alt="Ícone de UX Design: Conheça o universo da experiência em produtos digitais">
+                            <div class="news__information">
+                                <span class="news__kind news__kind-course">Curso</span>
+                                <h4 class="news__name bootcamp-text-color-gray">UX Design: Conheça o universo da experiência em produtos digitais</h4>
+                                <span class="news__publishedDate bootcamp-text-color-gray">2 dias atrás</span>
+                            </div>
+                        </a>
+                    </li>
+
+                
+
+                    <li class="news__item header-news-item--highlighted">
+
+                        <a class="header-news-item-link news__link" href="https://cursos.alura.com.br/course/flash-skills-rag-agentes-ia?utm_source=gnarus&amp;utm_medium=timeline" target="" tabindex="-1">
+                            <img class="news__icon" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/flash-skills-rag-agentes-ia.svg" alt="Ícone de Flash Skills: RAG e Agentes de IA">
+                            <div class="news__information">
+                                <span class="news__kind news__kind-course">Curso</span>
+                                <h4 class="news__name bootcamp-text-color-gray">Flash Skills: RAG e Agentes de IA</h4>
+                                <span class="news__publishedDate bootcamp-text-color-gray">2 dias atrás</span>
+                            </div>
+                        </a>
+                    </li>
+
+                
+
+                    <li class="news__item header-news-item--highlighted">
+
+                        <a class="header-news-item-link news__link" href="https://cursos.alura.com.br/course/power-bi-storyteling-dados-tecnicas-visualizacao?utm_source=gnarus&amp;utm_medium=timeline" target="" tabindex="-1">
+                            <img class="news__icon" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/power-bi-storyteling-dados-tecnicas.svg" alt="Ícone de Power BI: dashboards interativos e análise de dados">
+                            <div class="news__information">
+                                <span class="news__kind news__kind-course">Curso</span>
+                                <h4 class="news__name bootcamp-text-color-gray">Power BI: dashboards interativos e análise de dados</h4>
+                                <span class="news__publishedDate bootcamp-text-color-gray">2 dias atrás</span>
+                            </div>
+                        </a>
+                    </li>
+
+                
+            </ul>
+            <a class="header-news-text news__more" href="https://cursos.alura.com.br/explore" tabindex="-1">Ver todas</a>
+        
+
+        
+
+    
+
+</div>
+                
+                
+                    <span class="menu__score --mobile-only">
+                    <h4 class="profile__my-score">Minha pontuação</h4>
+                    
+
+
+
+
+
+
+<a href="https://cursos.alura.com.br/points" class="points-link header-profile-pontos" data-username="barros-aline" aria-label="seu total de pontos é 3.7k">
+
+    <div class="levelMenu-header-user-points-xp" aria-hidden="true">
+        <span class="levelMenu-header-user-points-xp-points bootcamp-text-color" data-username="barros-aline">3.7k</span><span class="levelMenu-header-user-points-xp-name">xp</span>
+    </div>
+
+    
+
+
+
+
+
+
+<div class="pointsGrid pointsGrid--small" aria-label="total de pontos por dia">
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 10/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 11/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 12/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 13/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 14/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 15/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 16/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 17/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 18/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 19/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 20/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 21/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 22/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 23/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 24/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 25/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 26/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 27/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 28/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 29/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 30/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 31/07/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 01/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 02/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 03/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 04/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 05/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 06/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 07/08/2025
+			</span>
+		</div>
+	
+		<div class="pointsGrid-cell pointsGrid-cell--no-score" aria-hidden="true">
+			<span class="pointsGrid-cell-details">
+				
+					
+					
+						não ganhou pontos
+					
+				
+				em 08/08/2025
+			</span>
+		</div>
+	
+</div>
+
+</a>
+                
+            </span>
+            </div>
+
+            <div class="menu__navigation">
+                <nav class="navigation">
+                    <ul class="navigation__list">
+                        <li class="navigation__item --desktop-only">
+                            <a href="https://cursos.alura.com.br/dashboard" class="navigation__item-dashboard">Dashboard</a>
+                        </li>
+                        <li class="navigation__item --mobile-only">
+                            <a href="https://cursos.alura.com.br/dashboard" class="navigation__item-dashboard">Home</a>
+                        </li>
+                        <li class="navigation__item --mobile-only">
+                            <a href="https://cursos.alura.com.br/history" class="navigation__item-dashboard">Meus Cursos e Certificados</a>
+                        </li>
+                        
+                            <li class="navigation__item --mobile-only">
+                                <a href="https://cursos.alura.com.br/learning-guide/engagement" class="navigation__item-dashboard">Formações e Planos de Estudos</a>
+                            </li>
+                        
+                        
+                            <li class="navigation__item --mobile-only">
+                                <a href="https://cursos.alura.com.br/discover" class="navigation__item-dashboard">Descobrir</a>
+                            </li>
+                        
+                        
+
+                        <li class="navigation__item">
+                            <button class="navigation__item-name" aria-controls="community-menu" aria-expanded="false">
+                                Comunidade</button>
+                            <ul id="community-menu" class="navigation__sublist">
+                                
+
+
+
+
+
+    <li class="navigation__subitem subitem">
+        <a href="https://discord.com/oauth2/authorize?client_id=1278070632013238334&amp;response_type=code&amp;redirect_uri=https%3A%2F%2Fcursos.alura.com.br%2Fdiscord%2Fcallback&amp;scope=email+identify+guilds.join" target="_blank" class="subitem__link">
+            <div class="subitem__icon --discord"></div>
+            <div class="subitem__information">
+                <h4 class="subitem__name">Discord</h4>
+                <p class="subitem__description">Estude com outras pessoas na nossa comunidade no Discord</p>
+            </div>
+        </a>
+    </li>
+
+
+
+    <li class="navigation__subitem subitem">
+        <a href="https://cursos.alura.com.br/forum" class="subitem__link">
+            <div class="subitem__icon --forum"></div>
+            <div class="subitem__information">
+                <h4 class="subitem__name">Fórum</h4>
+                <p class="subitem__description">Interaja, converse e tire dúvidas no nosso fórum</p>
+            </div>
+        </a>
+    </li>
+    <li class="navigation__subitem subitem">
+        <a href="https://cursos.alura.com.br/forum/participacao" class="subitem__link">
+            <div class="subitem__icon --forum-mine"></div>
+            <div class="subitem__information">
+                <h4 class="subitem__name">Minhas interações</h4>
+                <p class="subitem__description">Tópicos que participou no Fórum</p>
+            </div>
+        </a>
+    </li>
+
+
+
+
+
+
+
+    
+
+
+                            </ul>
+                        </li>
+                        <li class="navigation__item --mobile-only">
+                            <button class="navigation__item-name" aria-controls="profile-menu" aria-expanded="false">
+                                Configurações</button>
+                            <ul id="profile-menu" class="navigation__sublist">
+                                
+
+
+
+
+
+
+
+
+
+    
+    
+
+    
+    
+
+
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/user/barros-aline" class="subitem__link">
+        <div class="subitem__icon --mine"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Perfil &amp; Certificados</h4>
+            <p class="subitem__description">Gerencie seu perfil e acompanhe sua evolução</p>
+        </div>
+    </a>
+</li>
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/my_profile" class="subitem__link">
+        <div class="subitem__icon --edit"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Editar meu perfil</h4>
+        </div>
+    </a>
+</li>
+
+
+
+
+
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/user/payments" class="subitem__link">
+        <div class="subitem__icon --purchases"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Minha matrícula</h4>
+            <p class="subitem__description">Nota fiscal e detalhes do seu plano</p>
+        </div>
+    </a>
+</li>
+
+
+
+
+
+
+
+
+
+
+    
+
+
+<li class="navigation__subitem subitem">
+    <a href="https://cursos.alura.com.br/signout" class="subitem__link">
+        <div class="subitem__icon --logout"></div>
+        <div class="subitem__information">
+            <h4 class="subitem__name">Sair</h4>
+        </div>
+    </a>
+</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/menu.011fb43f.js.download"></script>
+
+		
+		
+	
+	<link rel="stylesheet" href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/classPageMenu.dd9b21cd.css">
+
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/avatarOnError.f8bd8956.js.download"></script>
+
+
+	
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+	<iframe src="https://stape.alura.com.br/ns.html?id=GTM-NTLWWLR"
+			height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+<section class="task class-page-for-VIDEO " data-allow-answer="" data-task-section-exam="false" data-task-type="video" data-task-id="136473" data-author-id="7245688" data-course-code="logica-programacao-mergulhe-programacao-javascript" data-section-name="Iniciando com JavaScript" data-section-id="17266" data-section-number="1" data-domain="cursos.alura.com.br" data-hasfeedbackanswer="false" data-url-prefix="/" data-already-seen-task="true" data-course-name="Lógica de programação: mergulhe em programação com JavaScript" data-category-name="Programação" data-subcategory-name="Lógica de programação" data-workload="6" data-teachers="Guilherme Lima,Mônica Mazzochi Hillman" data-is-preview="">
+
+	<section class="task-body">
+		
+
+		
+
+		
+
+		
+
+
+
+
+
+
+
+
+
+
+
+<header class="task-body-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        
+        <button title="Fechar menu" aria-label="Fechar menu" type="button" class="theatermode openMenu-button task-menu-button " id="menu-button-header">
+        </button>
+    
+    <div class="container">
+        <h1 class="task-body-header-title">
+            
+            
+            <svg class="task-body-header-title-svg" aria-label="Atividade de Vídeo">
+                <use xlink:href="/assets/images/classPage/icon-menu-icons.svg#VIDEO"></use>
+            </svg>
+            <small>06</small>
+            <span class="task-body-header-title-text"> Carregando o projeto base</span>
+        </h1>
+        
+            <div class="task-body-header-actions">
+                <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473/next" class="task-actions-button task-actions-button-next task-submit bootcamp-primary-button-theme" style="background-color: #2A7AE4">
+                    
+                        
+                        
+                            Próxima Atividade
+                        
+                    
+                </a>
+            </div>
+        
+
+
+        
+            
+
+
+
+
+
+
+
+
+
+
+<div class="theater-video settings">
+	<button type="button" class="settings-button" aria-label="Configurações">
+		<svg class="settings-button-icon">
+			<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#MENU_SETTINGS"></use>
+		</svg>
+	</button>
+	<div class="settings-box">
+		<ul class="settings-box-list">
+			
+				<li class="settings-box-item">
+					<button data-light-mode="Modo claro" data-dark-mode="Modo noturno" class="light-mode-action --menu-setting darkModeButton settings-box-item-darkmode">
+							Modo claro
+					</button>
+				</li>
+			
+			
+				
+				
+				
+					
+						<li class="settings-box-item settings-box-item-player">
+							<a class="video-problems" href="https://cursos.alura.com.br/video/diagnostic?taskId=136473" target="_blank">
+								Problemas com o vídeo?
+								<span hidden="">indisponível</span>
+							</a>
+						</li>
+						<li class="settings-box-item settings-box-item-shortcuts">
+							<button class="shortcuts-action">
+								Atalhos de teclado
+							</button>
+						</li>
+					
+					
+						
+							
+							
+								<li class="settings-box-item settings-box-item-suggestion"><a href="https://cursos.alura.com.br/suggestions/new/logica-programacao-mergulhe-programacao-javascript/136473/question">Sugerir alteração</a></li>
+							
+						
+					
+				
+				
+			
+			
+		</ul>
+		<span class="settings-box-title"></span>
+	</div>
+</div>
+
+        
+    </div>
+</header>
+
+		
+
+		<div class="task-body__wrapper">
+			<main class="task-body-main container" data-should-warn="false">
+				
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+		
+
+
+
+
+
+
+
+
+
+    
+    
+        <section class="video" id="task-content">
+            <div class="container theater-mode">
+                
+
+
+
+
+
+
+
+
+
+
+<div class="video settings">
+	<button type="button" class="settings-button" aria-label="Configurações">
+		<svg class="settings-button-icon">
+			<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#MENU_SETTINGS"></use>
+		</svg>
+	</button>
+	<div class="settings-box">
+		<ul class="settings-box-list">
+			
+				<li class="settings-box-item">
+					<button data-light-mode="Modo claro" data-dark-mode="Modo noturno" class="light-mode-action --menu-setting darkModeButton settings-box-item-darkmode">
+							Modo claro
+					</button>
+				</li>
+			
+			
+				
+				
+				
+					
+						<li class="settings-box-item settings-box-item-player">
+							<a class="video-problems" href="https://cursos.alura.com.br/video/diagnostic?taskId=136473" target="_blank">
+								Problemas com o vídeo?
+								<span hidden="">indisponível</span>
+							</a>
+						</li>
+						<li class="settings-box-item settings-box-item-shortcuts">
+							<button class="shortcuts-action">
+								Atalhos de teclado
+							</button>
+						</li>
+					
+					
+						
+							
+							
+								<li class="settings-box-item settings-box-item-suggestion"><a href="https://cursos.alura.com.br/suggestions/new/logica-programacao-mergulhe-programacao-javascript/136473/question">Sugerir alteração</a></li>
+							
+						
+					
+				
+				
+			
+			
+		</ul>
+		<span class="settings-box-title"></span>
+	</div>
+</div>
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="video" class="video-container">
+    <div id="video-container-data" data-max-playback-rate="" data-section-id="17266" data-course="logica-programacao-mergulhe-programacao-javascript" data-playback-rate="1.0" data-task-id="136473" data-quality="hd" data-course-id="3270" data-autoplay-type="NONE" data-autoplay-enabled="true" data-autoplay-menu-option-none="Desativado" data-autoplay-menu-option-videos="Vídeos" data-autoplay-menu-option-tasks="Atividades" data-autoplay-continue-text="Continuar" data-autoplay-cancel-text="Cancelar" data-autoplay-next-task-modal-title="Próxima Atividade" data-autoplay-still-here-modal-text="Você está aí? Clique no vídeo para continuar a aula" data-next-task-countdown-title="Em 8 segundos" data-gnarus-name="alura" data-error-message="&lt;p&gt;Não foi possível reproduzir o vídeo. Para ter um diagnóstico mais detalhado entre na &lt;a href=&quot;/video/diagnostic?taskId=136473&quot;&gt;página de diagnóstico de video&lt;/a&gt;&lt;/p&gt;" data-error-label="Não foi possível reproduzir o vídeo. Para ter um diagnóstico mais detalhado entre em /video/diagnostic?taskId=136473 diagnóstico de video">
+
+        
+    
+          <video-js id="video-player" class="video-js vjs-big-play-centered vjs-default-skin video-player-frame video-player vjs-fluid video-player-dimensions vjs-workinghover vjs-v8 vjs-controls-enabled vjs-has-started vjs-playing vjs-user-inactive" oncontextmenu="return false;" preload="auto" controlslist="nodownload" tabindex="-1" role="region" lang="pt-br" translate="no" aria-label="Video Player"><video tabindex="-1" role="application" controlslist="nodownload" preload="auto" oncontextmenu="return false;" class="vjs-tech" id="video-player_html5_api" src="https://gnarus-video.4986a99d4a6ebf7ab87ee6461d95b58b.r2.cloudflarestorage.com/alura/853201676-hd.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20250808T172448Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=099e678757b68a07f650f27240529bce%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Expires=7200&amp;X-Amz-Signature=545e448e4634764b5d3f69d26aec61c8d3269a1a0085ae9a44cf26441ac647e0"></video>
+           <div class="vjs-poster vjs-hidden" aria-disabled="false"></div><div class="vjs-title-bar vjs-hidden"><div class="vjs-title-bar-title" id="vjs-title-bar-title-91"></div><div class="vjs-title-bar-description" id="vjs-title-bar-description-92"></div></div><div class="vjs-text-track-display" translate="yes" aria-live="off" aria-atomic="true" style="inset-inline: 191px;"><div style="position: absolute; inset: 0px; margin: 1.5%;"></div></div><div class="vjs-loading-spinner" dir="ltr"><span class="vjs-control-text">Video Player is loading.</span></div><button class="vjs-big-play-button" type="button" title="Play Video" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Play Video</span></button><div class="vjs-control-bar" dir="ltr"><div class="vjs-progress-control vjs-control"><div tabindex="0" class="vjs-progress-holder vjs-slider vjs-slider-horizontal" role="slider" aria-valuenow="93.23" aria-valuemin="0" aria-valuemax="100" aria-label="Progress Bar" aria-valuetext="6:26 of 6:54"><div class="vjs-load-progress" style="width: 100%;"><span class="vjs-control-text"><span>Loaded</span>: <span class="vjs-control-text-loaded-percentage">100.00%</span></span><div data-start="0" data-end="23.238" style="left: 0%; width: 5.61%;"></div><div data-start="183.0829" data-end="414.526667" style="left: 44.17%; width: 55.83%;"></div></div><div class="vjs-mouse-display" style="left: 1280px;"><div class="vjs-time-tooltip" aria-hidden="true" style="right: -28px;">5:45</div></div><div class="vjs-play-progress vjs-slider-bar" aria-hidden="true" style="width: 93.23%;"><div class="vjs-time-tooltip" aria-hidden="true" style="right: -13px;">6:26</div></div></div></div><button class="vjs-play-control vjs-control vjs-button vjs-playing" type="button" title="Pause" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Pause</span></button><div class="vjs-volume-panel vjs-control vjs-volume-panel-horizontal"><button class="vjs-mute-control vjs-control vjs-button vjs-vol-1" type="button" title="Mute" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Mute</span></button><div class="vjs-volume-control vjs-control vjs-volume-horizontal"><div tabindex="0" class="vjs-volume-bar vjs-slider-bar vjs-slider vjs-slider-horizontal" role="slider" aria-valuenow="22" aria-valuemin="0" aria-valuemax="100" aria-label="Volume Level" aria-live="polite" aria-valuetext="22%"><div class="vjs-mouse-display"><div class="vjs-volume-tooltip" aria-hidden="true"></div></div><div class="vjs-volume-level" style="width: 21.95%;"><span class="vjs-control-text"></span></div></div></div></div><div class="vjs-current-time vjs-time-control vjs-control"><span class="vjs-control-text" role="presentation">Current Time&nbsp;</span><span class="vjs-current-time-display" role="presentation">6:26</span></div><div class="vjs-time-control vjs-time-divider" aria-hidden="true"><div><span>/</span></div></div><div class="vjs-duration vjs-time-control vjs-control"><span class="vjs-control-text" role="presentation">Duration&nbsp;</span><span class="vjs-duration-display" role="presentation">6:54</span></div><div class="vjs-menu-button vjs-menu-button-popup vjs-control vjs-button"><button class="vjs-autoplay-menu vjs-button" type="button" aria-disabled="false" aria-haspopup="true" aria-expanded="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite"></span></button><div class="vjs-menu"><ul class="vjs-menu-content" role="menu"><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="true"><span class="vjs-menu-item-text">Desativado</span><span class="vjs-control-text" aria-live="polite">, selected</span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">Vídeos</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item vjs-selected" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="true"><span class="vjs-menu-item-text">Atividades</span><span class="vjs-control-text" aria-live="polite">, selected</span></li></ul></div></div><div class="vjs-playback-rate vjs-menu-button vjs-menu-button-popup vjs-control vjs-button"><div class="vjs-playback-rate-value" id="vjs-playback-rate-value-label-video-player_component_324">1x</div><button class="vjs-playback-rate vjs-menu-button vjs-menu-button-popup vjs-button" type="button" aria-disabled="false" title="Playback Rate" aria-haspopup="true" aria-expanded="false" aria-describedby="vjs-playback-rate-value-label-video-player_component_324"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Playback Rate</span></button><div class="vjs-menu"><ul class="vjs-menu-content" role="menu"><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">3x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">2.5x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">2x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">1.75x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">1.5x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">1.25x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item vjs-selected" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="true"><span class="vjs-menu-item-text">1x</span><span class="vjs-control-text" aria-live="polite">, selected</span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">0.75x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">0.5x</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">0.25x</span><span class="vjs-control-text" aria-live="polite"></span></li></ul></div></div><div class="vjs-subtitles-button vjs-menu-button vjs-menu-button-popup vjs-control vjs-button"><button class="vjs-subtitles-button vjs-menu-button vjs-menu-button-popup vjs-button" type="button" aria-disabled="false" title="Subtitles" aria-haspopup="true" aria-expanded="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Subtitles</span></button><div class="vjs-menu"><ul class="vjs-menu-content" role="menu"><li class="vjs-menu-item vjs-selected" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="true"><span class="vjs-menu-item-text">subtitles off</span><span class="vjs-control-text" aria-live="polite">, selected</span></li><li class="vjs-menu-item vjs-subtitles-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">Português (Brasil)</span><span class="vjs-control-text" aria-live="polite"></span></li></ul></div></div><div class="vjs-quality-selector vjs-menu-button vjs-menu-button-popup vjs-control vjs-button"><button class="vjs-menu-button vjs-menu-button-popup vjs-button" type="button" aria-disabled="false" aria-haspopup="true" aria-expanded="false" title="Open quality selector menu"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Open quality selector menu</span></button><div class="vjs-menu"><ul class="vjs-menu-content" role="menu"><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">fullhd</span><span class="vjs-control-text" aria-live="polite"></span></li><li class="vjs-menu-item vjs-selected" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="true"><span class="vjs-menu-item-text">hd</span><span class="vjs-control-text" aria-live="polite">, selected</span></li><li class="vjs-menu-item" tabindex="-1" role="menuitemradio" aria-disabled="false" aria-checked="false"><span class="vjs-menu-item-text">sd</span><span class="vjs-control-text" aria-live="polite"></span></li></ul></div></div><button class="vjs-picture-in-picture-control vjs-control vjs-button" type="button" title="Picture-in-Picture" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Picture-in-Picture</span></button><button class="vjs-control vjs-button theater-mode-player-icon close" type="button" aria-disabled="false" title="Close Theater Mode"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Close Theater Mode</span></button><button class="vjs-fullscreen-control vjs-control vjs-button" type="button" title="Fullscreen" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Fullscreen</span></button></div><div class="vjs-error-display vjs-modal-dialog vjs-hidden " tabindex="-1" aria-describedby="video-player_component_594_description" aria-hidden="true" aria-label="Modal Window" role="dialog" aria-live="polite"><p class="vjs-modal-dialog-description vjs-control-text" id="video-player_component_594_description">This is a modal window.</p><div class="vjs-modal-dialog-content" role="document"></div></div><div class="vjs-modal-dialog vjs-hidden  vjs-text-track-settings" tabindex="-1" aria-describedby="video-player_component_600_description" aria-hidden="true" aria-label="Caption Settings Dialog" role="dialog" aria-live="polite"><p class="vjs-modal-dialog-description vjs-control-text" id="video-player_component_600_description">Beginning of dialog window. Escape will cancel and close the window.</p><div class="vjs-modal-dialog-content" role="document"><div class="vjs-track-settings-colors"><fieldset class="vjs-fg vjs-track-setting"><legend id="captions-text-legend-video-player_component_600">Text</legend><span class="vjs-text-color"><label id="captions-foreground-color-video-player_component_600" class="vjs-label" for="vjs_select_627">Color</label><select id="vjs_select_627" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600"><option id="captions-foreground-color-video-player_component_600-White" value="#FFF" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-White">White</option><option id="captions-foreground-color-video-player_component_600-Black" value="#000" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Black">Black</option><option id="captions-foreground-color-video-player_component_600-Red" value="#F00" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Red">Red</option><option id="captions-foreground-color-video-player_component_600-Green" value="#0F0" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Green">Green</option><option id="captions-foreground-color-video-player_component_600-Blue" value="#00F" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Blue">Blue</option><option id="captions-foreground-color-video-player_component_600-Yellow" value="#FF0" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Yellow">Yellow</option><option id="captions-foreground-color-video-player_component_600-Magenta" value="#F0F" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Magenta">Magenta</option><option id="captions-foreground-color-video-player_component_600-Cyan" value="#0FF" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-color-video-player_component_600 captions-foreground-color-video-player_component_600-Cyan">Cyan</option></select></span><span class="vjs-text-opacity vjs-opacity"><label id="captions-foreground-opacity-video-player_component_600" class="vjs-label" for="vjs_select_632">Opacity</label><select id="vjs_select_632" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-opacity-video-player_component_600"><option id="captions-foreground-opacity-video-player_component_600-Opaque" value="1" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-opacity-video-player_component_600 captions-foreground-opacity-video-player_component_600-Opaque">Opaque</option><option id="captions-foreground-opacity-video-player_component_600-SemiTransparent" value="0.5" aria-labelledby="captions-text-legend-video-player_component_600 captions-foreground-opacity-video-player_component_600 captions-foreground-opacity-video-player_component_600-SemiTransparent">Semi-Transparent</option></select></span></fieldset><fieldset class="vjs-bg vjs-track-setting"><legend id="captions-background-video-player_component_600">Text Background</legend><span class="vjs-bg-color"><label id="captions-background-color-video-player_component_600" class="vjs-label" for="vjs_select_642">Color</label><select id="vjs_select_642" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600"><option id="captions-background-color-video-player_component_600-Black" value="#000" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Black">Black</option><option id="captions-background-color-video-player_component_600-White" value="#FFF" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-White">White</option><option id="captions-background-color-video-player_component_600-Red" value="#F00" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Red">Red</option><option id="captions-background-color-video-player_component_600-Green" value="#0F0" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Green">Green</option><option id="captions-background-color-video-player_component_600-Blue" value="#00F" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Blue">Blue</option><option id="captions-background-color-video-player_component_600-Yellow" value="#FF0" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Yellow">Yellow</option><option id="captions-background-color-video-player_component_600-Magenta" value="#F0F" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Magenta">Magenta</option><option id="captions-background-color-video-player_component_600-Cyan" value="#0FF" aria-labelledby="captions-background-video-player_component_600 captions-background-color-video-player_component_600 captions-background-color-video-player_component_600-Cyan">Cyan</option></select></span><span class="vjs-bg-opacity vjs-opacity"><label id="captions-background-opacity-video-player_component_600" class="vjs-label" for="vjs_select_647">Opacity</label><select id="vjs_select_647" aria-labelledby="captions-background-video-player_component_600 captions-background-opacity-video-player_component_600"><option id="captions-background-opacity-video-player_component_600-Opaque" value="1" aria-labelledby="captions-background-video-player_component_600 captions-background-opacity-video-player_component_600 captions-background-opacity-video-player_component_600-Opaque">Opaque</option><option id="captions-background-opacity-video-player_component_600-SemiTransparent" value="0.5" aria-labelledby="captions-background-video-player_component_600 captions-background-opacity-video-player_component_600 captions-background-opacity-video-player_component_600-SemiTransparent">Semi-Transparent</option><option id="captions-background-opacity-video-player_component_600-Transparent" value="0" aria-labelledby="captions-background-video-player_component_600 captions-background-opacity-video-player_component_600 captions-background-opacity-video-player_component_600-Transparent">Transparent</option></select></span></fieldset><fieldset class="vjs-window vjs-track-setting"><legend id="captions-window-video-player_component_600">Caption Area Background</legend><span class="vjs-window-color"><label id="captions-window-color-video-player_component_600" class="vjs-label" for="vjs_select_657">Color</label><select id="vjs_select_657" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600"><option id="captions-window-color-video-player_component_600-Black" value="#000" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Black">Black</option><option id="captions-window-color-video-player_component_600-White" value="#FFF" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-White">White</option><option id="captions-window-color-video-player_component_600-Red" value="#F00" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Red">Red</option><option id="captions-window-color-video-player_component_600-Green" value="#0F0" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Green">Green</option><option id="captions-window-color-video-player_component_600-Blue" value="#00F" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Blue">Blue</option><option id="captions-window-color-video-player_component_600-Yellow" value="#FF0" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Yellow">Yellow</option><option id="captions-window-color-video-player_component_600-Magenta" value="#F0F" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Magenta">Magenta</option><option id="captions-window-color-video-player_component_600-Cyan" value="#0FF" aria-labelledby="captions-window-video-player_component_600 captions-window-color-video-player_component_600 captions-window-color-video-player_component_600-Cyan">Cyan</option></select></span><span class="vjs-window-opacity vjs-opacity"><label id="captions-window-opacity-video-player_component_600" class="vjs-label" for="vjs_select_662">Opacity</label><select id="vjs_select_662" aria-labelledby="captions-window-video-player_component_600 captions-window-opacity-video-player_component_600"><option id="captions-window-opacity-video-player_component_600-Transparent" value="0" aria-labelledby="captions-window-video-player_component_600 captions-window-opacity-video-player_component_600 captions-window-opacity-video-player_component_600-Transparent">Transparent</option><option id="captions-window-opacity-video-player_component_600-SemiTransparent" value="0.5" aria-labelledby="captions-window-video-player_component_600 captions-window-opacity-video-player_component_600 captions-window-opacity-video-player_component_600-SemiTransparent">Semi-Transparent</option><option id="captions-window-opacity-video-player_component_600-Opaque" value="1" aria-labelledby="captions-window-video-player_component_600 captions-window-opacity-video-player_component_600 captions-window-opacity-video-player_component_600-Opaque">Opaque</option></select></span></fieldset></div><div class="vjs-track-settings-font"><fieldset class="vjs-font-percent vjs-track-setting"><legend id="captions-font-size-video-player_component_600">Font Size</legend><select id="vjs_select_677" aria-labelledby="captions-font-size-video-player_component_600"><option id="vjs-track-option-678-50" value="0.50" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-678-50">50%</option><option id="vjs-track-option-679-75" value="0.75" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-679-75">75%</option><option id="vjs-track-option-680-100" value="1.00" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-680-100">100%</option><option id="vjs-track-option-681-125" value="1.25" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-681-125">125%</option><option id="vjs-track-option-682-150" value="1.50" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-682-150">150%</option><option id="vjs-track-option-683-175" value="1.75" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-683-175">175%</option><option id="vjs-track-option-684-200" value="2.00" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-684-200">200%</option><option id="vjs-track-option-685-300" value="3.00" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-685-300">300%</option><option id="vjs-track-option-686-400" value="4.00" aria-labelledby="captions-font-size-video-player_component_600 vjs-track-option-686-400">400%</option></select></fieldset><fieldset class="vjs-edge-style vjs-track-setting"><legend id="captions-edge-style-video-player_component_600">Text Edge Style</legend><select id="vjs_select_696" aria-labelledby="captions-edge-style-video-player_component_600"><option id="vjs-track-option-697-None" value="none" aria-labelledby="captions-edge-style-video-player_component_600 vjs-track-option-697-None">None</option><option id="vjs-track-option-698-Raised" value="raised" aria-labelledby="captions-edge-style-video-player_component_600 vjs-track-option-698-Raised">Raised</option><option id="vjs-track-option-699-Depressed" value="depressed" aria-labelledby="captions-edge-style-video-player_component_600 vjs-track-option-699-Depressed">Depressed</option><option id="vjs-track-option-700-Uniform" value="uniform" aria-labelledby="captions-edge-style-video-player_component_600 vjs-track-option-700-Uniform">Uniform</option><option id="vjs-track-option-701-Dropshadow" value="dropshadow" aria-labelledby="captions-edge-style-video-player_component_600 vjs-track-option-701-Dropshadow">Drop shadow</option></select></fieldset><fieldset class="vjs-font-family vjs-track-setting"><legend id="captions-font-family-video-player_component_600">Font Family</legend><select id="vjs_select_711" aria-labelledby="captions-font-family-video-player_component_600"><option id="vjs-track-option-712-ProportionalSansSerif" value="proportionalSansSerif" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-712-ProportionalSansSerif">Proportional Sans-Serif</option><option id="vjs-track-option-713-MonospaceSansSerif" value="monospaceSansSerif" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-713-MonospaceSansSerif">Monospace Sans-Serif</option><option id="vjs-track-option-714-ProportionalSerif" value="proportionalSerif" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-714-ProportionalSerif">Proportional Serif</option><option id="vjs-track-option-715-MonospaceSerif" value="monospaceSerif" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-715-MonospaceSerif">Monospace Serif</option><option id="vjs-track-option-716-Casual" value="casual" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-716-Casual">Casual</option><option id="vjs-track-option-717-Script" value="script" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-717-Script">Script</option><option id="vjs-track-option-718-SmallCaps" value="small-caps" aria-labelledby="captions-font-family-video-player_component_600 vjs-track-option-718-SmallCaps">Small Caps</option></select></fieldset></div><div class="vjs-track-settings-controls"><button class="vjs-default-button" type="button" title="restore all settings to the default values" aria-disabled="false">Reset</button><button class="vjs-done-button" type="button" title="restore all settings to the default values" aria-disabled="false">Done</button></div></div><button class="vjs-close-button vjs-control vjs-button" type="button" title="Close Modal Dialog" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Close Modal Dialog</span></button><p class="vjs-control-text">End of dialog window.</p></div><div class="vjs-modal-dialog vjs-hidden autoplay-not-watching-alert" tabindex="-1" aria-describedby="video-player_component_892_description" aria-hidden="true" aria-label="Modal Window" role="dialog" aria-live="polite"><p class="vjs-modal-dialog-description vjs-control-text" id="video-player_component_892_description">This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.</p><div class="vjs-modal-dialog-content" role="document">Você está aí? Clique no vídeo para continuar a aula<button class="vjs-big-play-button" type="button" title="Play Video" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Play Video</span></button></div><button class="vjs-close-button vjs-control vjs-button" type="button" title="Close Modal Dialog" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Close Modal Dialog</span></button></div><div class="vjs-modal-dialog vjs-hidden autoplay-alert" tabindex="-1" aria-describedby="video-player_component_924_description" aria-hidden="true" aria-label="Modal Window" role="dialog" aria-live="polite"><p class="vjs-modal-dialog-description vjs-control-text" id="video-player_component_924_description">This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.</p><div class="vjs-modal-dialog-content" role="document">Próxima Atividade<button class="vjs-control vjs-button next-task-timer-text" type="button" aria-disabled="false" title="Em 8 segundos"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Em 8 segundos</span></button><button class="vjs-control vjs-button autoplay-nexttask-button" type="button" aria-disabled="false" title="Exibindo mensagens na tela (06min)"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Exibindo mensagens na tela (06min)</span></button><div class="vjs-control vjs-button autoplay-continue-button" tabindex="0" role="button" aria-disabled="false" title="Continuar"><span class="vjs-icon-placeholder" aria-hidden="true"><svg width="96" height="96" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="58" y="31.052" width="8" height="35.419" rx="4" fill="#fff"></rect><path fill-rule="evenodd" clip-rule="evenodd" d="M52.978 46.92L31.445 31.493c-1.507-1.102-3.445 0-3.445 1.763V64.11c0 1.763 1.938 2.865 3.445 1.763l21.533-15.427c1.077-.882 1.077-2.645 0-3.526z" fill="#fff"></path><circle cy="48" cx="48" r="45" class="border-continue-button" stroke="#fff" stroke-width="6" stroke-dasharray="NaN"></circle></svg></span><span class="vjs-control-text" aria-live="polite">Continuar</span></div><button class="vjs-control vjs-button autoplay-cancel-button" type="button" aria-disabled="false" title="Cancelar"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Cancelar</span></button></div><button class="vjs-close-button vjs-control vjs-button" type="button" title="Close Modal Dialog" aria-disabled="false"><span class="vjs-icon-placeholder" aria-hidden="true"></span><span class="vjs-control-text" aria-live="polite">Close Modal Dialog</span></button></div></video-js>
+        </div>
+</section>
+                
+
+
+
+
+
+
+
+
+
+                
+                    <section id="transcription" class="video-transcription video-transcription--inactive transcription-toggle">
+                        
+                            <h2 class="video-transcription-title">Transcrição</h2>
+                        
+                        <div class="formattedText" data-external-links="">
+                                <p><strong>Guilherme:</strong> Vamos iniciar nossos estudos!</p>
+<p>Fizemos o download do projeto básico <code>Games.js</code> que utilizaremos nesse curso. Por padrão, existem diversas ferramentas que podemos usar para criar o nosso código, editá-lo, compilá-lo e fazer várias outras coisas. Usaremos uma bem conhecida no mercado: o <em><strong>Visual Studio Code</strong></em>.</p>
+<blockquote>
+<p>Na atividade anterior a esse vídeo, você encontra o passo a passo necessário para rodar os códigos do curso. Além disso, também temos conteúdos que comparam outros editores de código e o motivo pelo qual preferimos o VS Code.</p>
+</blockquote>
+<p><strong>Guilherme:</strong> Nesse temos alguns arquivos.</p>
+<ul><li><code>img</code>, vamos usá-lo para editar as imagens do projeto;</li><li><code>app.js</code>, que ainda não tem nenhuma linha de código; </li><li><code>index.html</code>, referente a parte visual que vamos explorar em breve; </li><li><code>style.css</code>, os estilos.</li></ul>
+<p>Tudo isso foi criado pelo time da Moni. </p>
+<p><strong>Mônica:</strong> Isso mesmo, Gui! Como o HTML e o CSS não são linguagens de programação e esse é o foco desse curso, focaremos no <code>app.js</code>.</p>
+<h1>Entendendo o Jogo do Número Secreto</h1>
+<p><strong>Guilherme:</strong> Na pasta do projeto, clicamos com o botão direito no arquivo <code>index.html</code> e abri-lo no navegador. Feito isso, na tela visualizamos o desenho de um robô e ao lado o texto "Você acertou! Você descobriu o número secreto".</p>
+<p>Vamos entender melhor o que faremos nesse curso. Para isso, darei uma folha escrita "número secreto" e uma caneta para que a Môni escolha um número entre 1 e 100 sem me mostrar.</p>
+<p><strong>Mônica:</strong> Pronto!</p>
+<p><strong>Guilherme:</strong> Agora, vou fazer alguns chutes. O número secreto é 42? </p>
+<p><strong>Mônica:</strong> Não, é menor!</p>
+<p><strong>Guilherme:</strong> É 20?</p>
+<p><strong>Mônica:</strong> É maior que 20.</p>
+<p><strong>Guilherme:</strong> Então é 30?</p>
+<p><strong>Mônica:</strong> Na verdade, é menor.</p>
+<p><strong>Guilherme:</strong> 25, 28,29? </p>
+<p><strong>Mônica:</strong> É 29! </p>
+<p><strong>Guilherme:</strong> Descobrimos o número secreto! Nosso desafio é criar um jogo de adivinhação, exatamente como fizemos.</p>
+<p>Para isso, será necessário que o programa escolha um número secreto e a gente interaja com a pessoa que jogará, sempre perguntando qual número ela acha que é. Nisso, a pessoa irá fazer os chutes e daremos dicas se o número é maior ou menor. </p>
+<h1>Começando a criação do código</h1>
+<p>Então, no <em>Visual Studio Code</em> vamos começar a escrever o código. Apertamos <code>Ctrl+ B</code> para visualizarmos apenas o <code>app.js</code>.</p>
+<p>No navegador, repare que quando o jogo começa não é exibido nada. Queremos exibir uma mensagem na tela. Na programação existem diversos comandos, funções, atalhos e ferramentas que utilizamos para resolver esse desafio.</p>
+<p>Usaremos um código em <em>Javascript</em>, vamos entender um pouco sobre os padrões e como ele funciona. </p>
+<p>Para passar uma mensagem para a pessoa que iniciou o jogo, usaremos a palavra <code>alert</code> seguido de parênteses.</p>
+<blockquote>
+<p>Lembrando que usamos <code>alert</code> e não <code>alerta</code>, pois o Javascript foi desenvolvido utilizando o idioma inglês.</p>
+</blockquote>
+<p>Ao fazer isso, repare que o cursor fica entre os parênteses. Isso significa que podemos passar uma mensagem nesse espaço. Porém, existe uma regra. </p>
+<p>Para passar essa mensagem, adicionamos aspas. </p>
+<p><strong>Mônica:</strong> No caso do Javascript podemos usar tanto aspas simples como duplas. Sendo assim, a única preocupação é em manter sempre uma padronização em todo o código. Se você começar usando aspas simples, mantenha em todo o projeto. </p>
+<p><strong>Guilherme:</strong>  Em algumas linguagens, quando passamos uma mensagem é preciso utilizar aspas duplas, já outras permitem as aspas simples. No Javascript usaremos aspas simples.</p>
+<p>Em seguida, passaremos uma mensagem simples. </p>
+<p><strong>Mônica:</strong> Podemos colocar a mensagem mais tradicional para as pessoas que estão iniciando em programação, "Olá Mundo". </p>
+<p><strong>Guilherme:</strong> Ótimo! Feito isso, no fim da linha adicionamos <code>;</code>. </p>
+<p>No Javascript, o ponto e vírgula é inserido em um momento específico de interpretação. Esse não é nosso foco agora. No mundo real do desenvolvimento, existem ferramentas que inserem o ponto e vírgula quando nós não o fazemos. </p>
+<p>Como não usaremos nada disso, usaremos o <code>;</code> durante todo o curso. Então, Moni, se eu esquecer, por favor, me lembre.</p>
+<pre class="prettyprint"><code class="hljs language-scss"><span class="hljs-built_in">alert</span>('Olá mundo');
+</code><button type="button" class="clipit">Copiar código</button></pre>
+<p><strong>Mônica:</strong> A falta do ponto e vírgula não daria erro no código, mas cada linguagem tem sua particularidade e no Javascript, para identificar que o comando terminou é recomendado utilizar o ponto e vírgula.</p>
+<p><strong>Guilherme:</strong> Agora, salvamos o projeto apertando o comando <code>Ctrl + S</code>. </p>
+<p>Em seguida, acessamos o aplicativo no navegador e atualizamos apertando "F5". Feito isso, aparece uma mensagem escrita "Olá, Mundo". Clicamos no botão "Ok" e a tela exibe a imagem do robô.</p>
+<p>Ficou melhor! Mas, trocaremos a mensagem para "Boas-vindas ao jogo do Número Secreto". Novamente apertamos <code>Ctrl + S</code> para salvar.</p>
+<pre class="prettyprint"><code class="hljs language-rust"><span class="hljs-title function_ invoke__">alert</span>(<span class="hljs-symbol">'Boas</span>-vindas ao jogo <span class="hljs-keyword">do</span> Número Secreto');
+</code><button type="button" class="clipit">Copiar código</button></pre>
+<blockquote>
+<p>Lembre-se sempre de salvar todas as alterações de código!</p>
+</blockquote>
+<p>Atualizamos a página e visualizamos a nova mensagem. Clicamos em "Ok" e a tela é exibida.</p>
+<p><strong>Mônica:</strong> Daremos continuidade no vídeo seguinte. <strong>Até lá!</strong></p>
+                        </div>
+                    </section>
+                    
+                        <button class="video-transcription-button transcription-toggle" aria-hidden="true">
+                            <span class="video-transcription-button-text">
+                                    continuar lendo</span>
+                        </button>
+                    
+                
+            </div>
+        </section>
+    
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+				
+					
+
+
+
+
+
+
+
+	
+	
+		
+
+		<section class="task-actions">
+			<div class="container">
+				
+
+
+
+
+
+
+    
+        
+        <a href="https://cursos.alura.com.br/forum/curso-logica-programacao-mergulhe-programacao-javascript/exercicio-carregando-o-projeto-base/136473/novo" class=" task-actions-button task-actions-button-forum bootcamp-secondary-button-theme" target="_blank">
+            
+                
+                
+                    Discutir no Fórum
+                
+            
+        </a>
+    
+
+
+
+				
+				
+				
+				
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473/next" style="background-color: #2A7AE4" class="task-actions-button task-body-actions-button task-actions-button-next bootcamp-next-button bootcamp-primary-button-theme">
+						
+							
+							
+								Próxima Atividade
+							
+						
+					</a>
+				
+			</div>
+		</section>
+	
+
+
+				
+				
+					
+
+
+
+
+<div class="modalContainer">
+    <div class="modal" tabindex="-1" role="dialog">
+        <div class="modal-content">
+            <section class="modal-content-header">
+                <h4 class="modal-content-header-title">Atalhos de teclado</h4>
+                <button type="button" class="modal-content-header-close" aria-label="Fechar modal"></button>
+            </section>
+            <section class="modal-body">
+                <div class="normal-shortcut-keys">
+                    <table class="dashboard-table bootcamp-text-color-gray shortcut-table">
+                        <tbody>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/k-key.svg" alt="Letra k do teclado"> </td>
+                            <td>Tocar/Pausar o vídeo</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/m-key.svg" alt="Letra m do teclado"></td>
+                            <td>Mutar/Desmutar o vídeo</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/f-key.svg" alt="Letra f do teclado"></td>
+                            <td>Ativar/Desativar a tela cheia (full screen)</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/left-key.svg" alt="Seta para a esquerda"></td>
+                            <td>Voltar 10 segundos a reprodução do vídeo</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/right-key.svg" alt="Seta para a direita"></td>
+                            <td>Avançar 10 segundos a reprodução do vídeo</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/up-key.svg" alt="Seta para cima"></td>
+                            <td>Aumentar o volume em 5%</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/down-key.svg" alt="Seta para baixo"></td>
+                            <td>Diminuir o volume em 5%</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/space-key.svg" alt="Tecla espaço"></td>
+                            <td>Toca/Pausa o vídeo quando nenhum botão estiver em foco (selecionado).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/space-key.svg" alt="Tecla espaço"></td>
+                            <td>Ativar/Desativar a função do botão que estiver em foco.</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="function-shortcut-keys">
+                    <table class="dashboard-table bootcamp-text-color-gray shortcut-table">
+                        <caption class="shortcuts-keys-title">Teclas de função</caption>
+                        <tbody>
+                            <tr>
+                                <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/play-key.svg" alt="Tecla multimídia Play"></td>
+                                <td>Tocar o vídeo</td>
+                            </tr>
+                            <tr>
+                                <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/pause-key.svg" alt="Tecla multimídia Pause"></td>
+                                <td>Pausar o vídeo</td>
+                            </tr>
+                            <tr>
+                                <td><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/stop-key.svg" alt="Tecla multimídia Stop"></td>
+                                <td>Parar o vídeo</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+				
+			</main>
+			
+		</div>
+	</section>
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<aside class="task-menu task-menu-iframe" style="position: fixed; transform: translateY(-157px);">
+	<section class="task-menu-header">
+			<a class="task-menu__return-to-course" href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript" title="Ir para página do curso">
+		</a><div class="task-menu-header-info"><a class="task-menu__return-to-course" href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript" title="Ir para página do curso">
+			</a><a class="task-menu-header-info-title" href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript" title="Ir para página do curso">
+				
+					
+					
+					
+						<img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/logica-programacao-mergulhe-program.svg" alt="ícone Lógica de programação: mergulhe em programação com JavaScript" class="task-menu-header-info-title-icon " width="37.5px" height="37.5px">
+					
+				
+				<h2 class="task-menu-header-info-title-text">Lógica de programação: mergulhe em programação com JavaScript</h2>
+			</a>
+			
+				<div class="task-menu-header-info-progress">
+					
+					<span class="task-menu-header-info-progress-percentage ">11%</span>
+					
+						
+						
+							
+						
+					
+					<span class="task-menu-header-info-progress-bar" style="background-image: linear-gradient(to right, #9de482, #9de482 11%, transparent 11%);"></span>
+				</div>
+			
+		</div>
+	</section>
+	
+		<form class="task-menu-header-search" target="_blank" action="https://cursos.alura.com.br/search/course/logica-programacao-mergulhe-programacao-javascript" method="get">
+			<label class="task-menu-header-search-title" for="query">Buscar neste curso</label>
+			<input class="task-menu-header-search-input" name="query" id="query" type="text" required="">
+			<button class="task-menu-header-search-button">Pesquisar <img aria-hidden="true" class="task-menu-header-search-button-img" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/icon-new-page.svg"></button>
+		</form>
+	
+	
+	<section class="task-menu-section sr-only">
+		<div class="task-menu-section-title">
+			<span class="task-menu-section-title-number ">Aula<strong>01</strong>
+				<span>de 05</span>
+			</span>
+			<h3 class="task-menu-section-title-text">
+				Iniciando com JavaScript
+			</h3>
+		</div>
+	</section>
+	<section class="task-menu-sections">
+		<h2 class="task-menu-sections-title">
+			Aula Atual
+		</h2>
+		<select class="task-menu-sections-select" onchange="location.href=&#39;/course/logica-programacao-mergulhe-programacao-javascript/section/&#39;+this.value+&#39;/tasks&#39;;">
+			
+				<option value="17266" selected="">01. Iniciando com JavaScript</option>
+			
+				<option value="17267">02. Condicionais e concatenação</option>
+			
+				<option value="17268">03. Loops e tentativas</option>
+			
+				<option value="17269">04. Boas práticas de programação</option>
+			
+				<option value="17270">05. Desafio</option>
+			
+		</select>
+	</section>
+	<nav class="task-menu-nav">
+		<h2 class="task-menu-nav-title">
+			
+				
+				
+					Atividades
+				
+			
+			<span>6 de 14</span>
+		</h2>
+		<ul class="task-menu-nav-list">
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136472" class="task-menu-nav-item-link task-menu-nav-item-link-VIDEO">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Vídeo concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#VIDEO"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">01</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Apresentação">
+							Apresentação
+						</span>
+						
+						<span class="task-menu-nav-item-infos">
+							
+								<span class="task-menu-nav-item-videoDuration" title="Ir para o Vídeo">02min</span>
+							
+						</span>
+					</span>
+					
+					</a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/190286" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Explicação concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#SETUP_EXPLANATION"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">02</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Aviso importante: Pré-requisitos!">
+							Aviso importante: Pré-requisitos!
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/196113" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Explicação concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#HQ_EXPLANATION"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">03</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="O que é lógica de programação?">
+							O que é lógica de programação?
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/196131" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Explicação concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#HQ_EXPLANATION"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">04</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="O que é uma linguagem de programação?">
+							O que é uma linguagem de programação?
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/137037" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Explicação concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#SETUP_EXPLANATION"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">05</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Preparando o ambiente">
+							Preparando o ambiente
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item task-menu-nav-item--selected">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473" class="task-menu-nav-item-link task-menu-nav-item-link-VIDEO">
+						
+						
+					<svg class="task-menu-nav-item-svg task-menu-nav-item-svg--done" aria-label="Atividade de Vídeo concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#VIDEO"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">06</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Carregando o projeto base">
+							Carregando o projeto base
+						</span>
+						
+						<span class="task-menu-nav-item-infos">
+							
+								<span class="task-menu-nav-item-videoDuration" title="Ir para o Vídeo">07min</span>
+							
+						</span>
+					</span>
+					
+					</a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136474" class="task-menu-nav-item-link task-menu-nav-item-link-VIDEO">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Vídeo não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#VIDEO"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">07</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Exibindo mensagens na tela">
+							Exibindo mensagens na tela
+						</span>
+						
+						<span class="task-menu-nav-item-infos">
+							
+								<span class="task-menu-nav-item-videoDuration" title="Ir para o Vídeo">06min</span>
+							
+						</span>
+					</span>
+					
+					</a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136475" class="task-menu-nav-item-link task-menu-nav-item-link-VIDEO">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Vídeo não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#VIDEO"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">08</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Comparando variáveis">
+							Comparando variáveis
+						</span>
+						
+						<span class="task-menu-nav-item-infos">
+							
+								<span class="task-menu-nav-item-videoDuration" title="Ir para o Vídeo">06min</span>
+							
+						</span>
+					</span>
+					
+					</a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/137038" class="task-menu-nav-item-link task-menu-nav-item-link-MULTIPLE_CHOICE">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Múltipla escolha não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#MULTIPLE_CHOICE"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">09</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Alert e prompt">
+							Alert e prompt
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/137039" class="task-menu-nav-item-link task-menu-nav-item-link-SINGLE_CHOICE">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Única escolha não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#SINGLE_CHOICE"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">10</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Alterando o valor das variáveis">
+							Alterando o valor das variáveis
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/138404" class="task-menu-nav-item-link task-menu-nav-item-link-SINGLE_CHOICE">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Única escolha não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#SINGLE_CHOICE"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">11</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Onde está o bug?">
+							Onde está o bug?
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/196159" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Explicação não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#HQ_EXPLANATION"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">12</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Pré-desafio: o que você precisa saber">
+							Pré-desafio: o que você precisa saber
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/137040" class="task-menu-nav-item-link task-menu-nav-item-link-TEXT_CONTENT">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Sem Resposta do Aluno não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#CHALLENGE"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">13</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="Desafio: hora da prática">
+							Desafio: hora da prática
+						</span>
+						
+					</span></a>
+				</li>
+			
+				
+				<li class="task-menu-nav-item ">
+					<a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/137042" class="task-menu-nav-item-link task-menu-nav-item-link-HQ_EXPLANATION">
+						
+						
+					<svg class="task-menu-nav-item-svg " aria-label="Atividade de Explicação não concluída">
+						<use xlink:href="/assets/images/classPage/icon-menu-icons.svg#WHAT_WE_LEARNED"></use>
+					</svg>
+					<span class="task-menu-nav-item-number">14</span>
+					<span class="task-menu-nav-item-text">
+						<span class="task-menu-nav-item-title" title="O que aprendemos?">
+							O que aprendemos?
+						</span>
+						
+					</span></a>
+				</li>
+			
+			
+		</ul>
+
+		
+
+		
+			
+			
+				<section class="task-menu-others" style="padding-bottom: 3rem;">
+					
+						
+						<a href="https://cursos.alura.com.br/forum/curso-logica-programacao-mergulhe-programacao-javascript/todos" class="task-menu-others-link task-menu-others-link-forum" title="Ir para o fórum do curso" target="_blank">
+							
+								
+								
+									Fórum do curso
+								
+							
+						</a>
+					
+				</section>
+			
+		
+	</nav>
+
+</aside>
+
+
+
+    
+
+</section><div class="full-screen__panel" style="display: none;">
+				<img id="full-screen__image" class="full-screen__image" src="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript/task/136473" alt="">
+				<div class="full-screen__actions">
+				<button class="button buttonAction partitura-download">Anterior</button><button class="button buttonAction partitura-download">Sair</button><button class="button buttonAction partitura-download">Próximo</button></div> 
+			</div>
+
+
+
+
+
+
+
+
+
+
+
+	
+	<!-- Hotjar Tracking Code for https://cursos.alura.com.br -->
+	<script>
+		(function(h,o,t,j,a,r){
+			h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+			h._hjSettings={hjid:1638253,hjsv:6};
+			a=o.getElementsByTagName('head')[0];
+			r=o.createElement('script');r.async=1;
+			r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+			a.appendChild(r);
+		})(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+	</script>
+
+	
+
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/jquery-3.6.0.min.7c14a783.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/buttonToggle.41524be9.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/sectionMenu.2bb600e2.js.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/submitTaskVerifier.e6e3bd5f.js.download"></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/purify.min.549c43ec.js.download"></script><iframe height="0" width="0" style="display: none; visibility: hidden;" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/saved_resource.html"></iframe>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/caret.2e5c0c9d.js.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/keydownWatchers.fdc4ec79.js.download" async=""></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/highlight.min.9b99da81.js.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/highlight.init.5870d8cf.js.download" async=""></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/preventsMultipleInteractions.1.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/assessment.78d1fb98.js.download" async=""></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/news.4f082bd3.js.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/populateGrid.41971c83.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/makeHeaderPoints.ed06bad3.js.download" async=""></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/submitChatbotSearch.01a619f9.j.download" async=""></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/menuSettings.fb011b3b.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/aria.a82b16ad.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/ProjectSubmit.a8947d3b.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/LinkSubmit.f6aa2060.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/classPage.dd568610.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/buttonDarkMode.fd8f514a.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/phrase.dfd04ee1.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/feedback.7962df4a.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/ExtraContentProgressRequest.7f.download"></script>
+
+
+	<!-- video specific -->
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/video.min.ea7aa2f3.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/silvermine-videojs-quality-sel.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/dash.all.min.831efc7a.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/videojs-dash.min.a5cb38de.js.download"></script>
+	<iframe id="_hjSafeContext_81910066" title="_hjSafeContext" tabindex="-1" aria-hidden="true" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/saved_resource(1).html" style="display: none !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important;"></iframe><script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/transcriptionToggle.afde441e.j.download"></script>
+
+
+	
+		<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/TheaterMode.e8c1420f.js.download"></script>
+		<script>new TheaterModeToggler().registerTheaterModeComponentOnVideoJS();</script>
+	
+	
+		<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/AutoPlay.57fcc40c.js.download"></script><iframe height="0" width="0" style="display: none; visibility: hidden;" src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/saved_resource(2).html"></iframe>
+	
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/lastMomentManager.b79a88c8.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/VideoPlayer.c106a78d.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/scroll-top.acd0a474.js.download"></script>
+	<script>
+		new VideoPlayer().build();
+	</script>
+
+
+
+
+
+
+
+
+
+
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/partitura.ed5e8367.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/audioProgress.049144a0.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/audioPlayer.38483a63.js.download"></script>
+
+
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/VideoTranscription.35d43dac.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/MarkdownProcessing.4fa8352c.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/clipboard.min.af8ab365.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/Clipper.4471c01b.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/scroll-to-top.1d1e7575.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/shortcuts-action.eba8a7c6.js.download"></script>
+	<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/ModalAndAlertHandler.81e9a5c4..download"></script>
+	
+	
+    
+
+	
+
+	
+
+	<script>
+		new VideoTranscription();
+		new MarkdownProcessing("https://cursos.alura.com.br").onLoad();
+		new Clipper("Copiar código", "Código copiado!", "Falha ao copiar o código!");
+		window.addEventListener('load', () => new BackToTopButton().init());
+		new ModalAndAlertHandler('logica-programacao-mergulhe-programacao-javascript').setupListeners();
+
+		const submitExamMessage = `Enviar avaliação`;
+	</script>
+
+
+
+
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/darkMode.d01066d5.js.download"></script>
+
+<script>new DarkModeToggler().refreshListener()</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/uploadImages.7c1a29db.css" rel="stylesheet">
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/UploadProgress.14749111.js.download"></script>
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/ImagesClient.b358c789.js.download"></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/marked.min.c69e14e8.js.download"></script>
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/enableForumButtons.1293253c.js.download"></script>
+
+<script>
+    var IMAGE_UPLOAD_MESSAGES = {
+        imageUploadMessageInit: `Anexe arquivos arrastando e soltando`,
+        imageUploadMessageDragEnter: `Solte a imagem para fazer o upload`,
+        imageUploadMessageDrop: `Enviando a imagem #images_names#`,
+        imageUploadMessageProgress: `Enviando a imagem #images_names#: #progress#%`,
+        imageUploadMessageUploaded: `Imagem enviada com sucesso!`,
+        imageUploadMessageSizeUnits: `MB`,
+        imageUploadMessageTag: `![Insira aqui a descrição dessa imagem para ajudar na acessibilidade](#url#) `
+    }
+</script>
+
+
+    
+        <link href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hackeditor.min.fcf421a7.css" rel="stylesheet">
+        <link href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hackeditor.custom.e0057fb6.css" rel="stylesheet">
+        <link href="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/github.754087c4.css" rel="stylesheet">
+
+        <script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hackeditor.min.fdc227ab.js.download"></script>
+        <script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/hackeditor.custom.83e90947.js.download"></script>
+        <script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/highlight.min.9b99da81.js.download"></script>
+        <script>
+            const setupEditorsOnPage = (e) => {
+                const toolbarActionsHints = {
+                    toggleHeadingActionHint: `Título`,
+                    toggleBoldActionHint: `Negrito`,
+                    toggleItalicActionHint: `Itálico`,
+                    toggleOrderedListActionHint: `Lista ordenada`,
+                    toggleUnorderedListActionHint: `Lista não ordenada`,
+                    togglePreviewActionHint: `Pré-visualizar`,
+                    drawTableActionHint: `Inserir Tabela`,
+                    drawCodeActionHint: `Inserir bloco de código`,
+                    drawLinkActionHint: `Inserir Link`,
+                    drawImageActionHint: `Inserir Imagem`,
+                    drawUploadedImageActionHint: `Upload de imagem`,
+                    undoActionHint: `Desfazer`,
+                    redoActionHint: `Refazer`
+                }
+
+                const imageUploadErrors = {
+                    imageErrorLimit: `Você só pode inserir 5 imagens por vez!`,
+                    imageFileNotAllowed: `O arquivo filename não é permitido, apenas imagens!`,
+                    imageVeryLarge: `O arquivo filename é maior que o limite de 2 MB.`,
+                    imageMaliciousFile: `O arquivo filename contém conteúdo malicioso.`
+                }
+
+                window.editors = window.editors || [];
+
+                const editorsElements = window.editors.map(ed => ed.element.id);
+
+                const textAreaEditors = Array.from(document.querySelectorAll('.hackeditor > textarea'));
+                textAreaEditors
+                    .filter(e => e.closest('.taskForms') == null)
+                    .filter(e => editorsElements.length == 0 ? true : !editorsElements.includes(e.id))
+                    .forEach(editorTextArea => {
+                        const editor = setupHackEditor({
+                            editorOptions: {
+                                element: editorTextArea,
+                                initialValue: editorTextArea.value || editorTextArea.innerText,
+                                syncPreview: true,
+                                maxHeight: "300px",
+                                toolbarActionsHints,
+                                imageUploadMessages: IMAGE_UPLOAD_MESSAGES,
+                                imageUploadErrors,
+                                imageUploadClient: new ImagesClient(
+                                    'https://www.gnarususercontent.com.br/images',
+                                    'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2MTY0NDM0MzQsImtleSI6IjdiMjcwMTliLWRlNDgtNGQyZi1iOTYyLTFkOWYyMzcyZjliNyJ9.ZBnDO5eAPNeO8zVrIZiYM0RiHiFkaQMkGR3jHKyltD0',
+                                    1,
+                                    7245688
+                                ),
+                                allowImageUpload: editorTextArea.dataset.allowImageUpload
+                            },
+                            extensions: {
+                                DOMPurify,
+                                marked,
+                                hljs
+                            }
+                        });
+
+                        window.editors.push({
+                            instance: editor,
+                            element: editorTextArea,
+                        });
+
+                        enableForumButtons();
+                });
+            }
+
+            window.addEventListener('DOMContentLoaded', setupEditorsOnPage);
+            document.addEventListener('change', setupEditorsOnPage);
+            window.setupEditorsOnPage = setupEditorsOnPage;
+        </script>
+    
+    
+
+
+<script src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/IframeChecker.05103d26.js.download"></script>
+
+
+<script type="text/javascript" id="" charset="">(function(a,b,c,d){a[c]=a[c]||[];a[c].push({eventType:"init",value:d,dc:"us"});a=b.getElementsByTagName("script")[0];b=b.createElement("script");b.async=!0;b.src="https://tags.creativecdn.com/OiIKV8DdRsC6DWlZuu25.js";a.parentNode.insertBefore(b,a)})(window,document,"rtbhEvents","OiIKV8DdRsC6DWlZuu25");</script><img src="./Lógica de programação_ mergulhe em programação com JavaScript_ Aula 1 - Atividade 6 Carregando o projeto base _ Alura - Cursos online de tecnologia_files/0655e09266801eaec24d177d15b218e6" width="1" height="1" scrolling="no" frameborder="0" style="display:none"></body></html>
